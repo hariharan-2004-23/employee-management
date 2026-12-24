@@ -1,0 +1,201 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    margin: 0;
+}
+
+header {
+    background-color: #172554;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 10px;
+}
+
+nav ul li a:hover {
+    color: #60a5fa;
+}
+
+
+#home {
+    background-color: white;
+    text-align: center;
+    padding: 60px 20px;
+    margin: 25px;
+}
+
+/* Home */
+#home {
+    background-color: white;
+    text-align: center;
+    padding: 60px 20px;
+    margin: 25px;
+}
+
+#home img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+#home h1 {
+    font-size: 32px;
+    margin: 20px;
+}
+
+#home h2 {
+    color: #2563eb;
+    margin: 15px;
+}
+
+#home p {
+    font-size: 16px;
+    margin: 20px;
+}
+
+/* Rounded Button */
+#home a {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 12px 30px;
+    margin-top: 15px;
+    border-radius: 25px;
+}
+
+/* Button Hover */
+#home a:hover {
+    background-color: #172554;
+}
+
+
+#home img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+#home h1 {
+    font-size: 32px;
+    margin: 20px;
+}
+
+#home h2 {
+    color: #2563eb;
+    margin: 15px;
+}
+
+#home p {
+    font-size: 16px;
+    margin: 20px;
+}
+
+#home a {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 12px 30px;
+    margin: 15px;
+}
+
+#home a:hover {
+    background-color: #172554;
+}
+
+#about {
+    background-color: white;
+    text-align: center;
+    padding: 40px;
+    margin: 25px;
+}
+
+#about h2 {
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+#about p {
+    line-height: 1.8;
+}
+
+#skills {
+    background-color: white;
+    text-align: center;
+    padding: 40px;
+    margin: 25px;
+}
+
+#skills h2 {
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+#skills ul {
+    list-style-position: inside;
+    padding: 0;
+}
+
+#skills li {
+    margin: 15px;
+    font-size: 16px;
+}
+
+#contact {
+    background-color: white;
+    text-align: center;
+    padding: 40px;
+    margin: 25px;
+}
+
+#contact h2 {
+    color: #172554;
+    margin-bottom: 25px;
+}
+
+#contact label {
+    display: block;
+    margin: 15px;
+}
+
+#contact input {
+    padding: 12px;
+    width: 50%;
+    border: 1px solid #ccc;
+}
+
+#contact input:hover {
+    border: 1px solid #2563eb;
+}
+
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}

@@ -1,0 +1,129 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #edf1f7;
+    color: #333;
+    margin: 0;
+}
+
+
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+#home {
+    background-color: white;
+}
+
+#home img {
+    width: 150px;
+    height: 150px;
+}
+
+#home h1 {
+    font-size: 32px;
+    margin: 15px;
+}
+
+#home h3 {
+    color: #2563eb;
+}
+
+.btn-primary:hover {
+    background-color: #172554;
+    border-color: #172554;
+}
+
+#about {
+    background-color: white;
+    margin-bottom: 25px;
+}
+
+#about h2,
+#skills h2,
+#contact h2,
+#projects h2 {
+    color: #172554;
+}
+
+#about p {
+    line-height: 1.8;
+}
+
+#skills {
+    background-color: white;
+    margin-bottom: 25px;
+}
+
+#skills .badge {
+    font-size: 15px;
+}
+
+#projects {
+    background-color: white;
+    margin-bottom: 25px;
+    margin-top: 25px;
+}
+
+.project-card {
+    height: 150px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.card {
+    border: 1px solid #ddd;
+    font-weight: bold;
+}
+
+.card:hover {
+    background-color: #e8efff;
+}
+
+
+#projects .container {
+    background-color: white;
+}
+
+#projects .card {
+    height: 100%;
+    border: 1px solid #ddd;
+}
+
+
+#projects .card-body {
+    padding: 20px;
+}
+
+#projects .carousel-control-prev {
+    width: 40px;
+    left: -45px;
+}
+
+#projects .carousel-control-next {
+    width: 40px;
+    right: -45px;
+}
+
+#projects .carousel-control-prev-icon,
+#projects .carousel-control-next-icon {
+    padding: 15px;
+}
+
+
+#contact .container {
+    background-color: white;
+}
+
+#contact .form-control {
+    border-radius: 5px;
+}
+
+#contact textarea {
+    resize: none;
+}
+
+footer {
+    margin-top: 30px;
+}

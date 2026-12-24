@@ -1,0 +1,64 @@
+.mover{
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  position: relative;
+  animation: mov 4s infinite ;
+}
+@keyframes mov{
+    from{
+        transform: translateX(0px);
+    }
+    to{
+        transform: translateX(600px);
+    }
+}
+nav{
+    display: flex;
+    gap: 20px;
+    position:sticky;
+    top: 0;
+    justify-content: center;
+}
+li{
+    list-style: none;
+    
+}
+a{
+    display: block;
+    text-decoration: none;
+    font-size: 20px;
+}
+.pseudo{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: relative;
+    transition: 4s;
+}
+
+.pseudo:hover{
+    background-color: blue;
+    width: 200px;
+    height: 200px;
+
+}
+
+
+.ani{
+    width: 100px;
+    height: 50px;
+    border: 6px solid red;
+    border-radius: 50%;
+    animation: spin 4s infinite; 
+}
+
+@keyframes spin{
+    to{
+        transform: rotate(360deg);
+    }
+}
+body{
+    display: grid;
+    gap: 250px;
+}
